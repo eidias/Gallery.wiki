@@ -9,6 +9,8 @@
 * [David Ebbo](http://blog.davidebbo.com) ([@davidebbo](https://twitter.com/davidebbo)) - Azure Web Sites
 * [Rowan Miller](http://romiller.com) ([@efmagicunicorns](https://twitter.com/efmagicunicorns)) - Entity Framework
 * [Arthur Vickers](https://blog.oneunicorn.com) ([@ajcvickers](https://twitter.com/ajcvickers)) - Entity Framework
+* [Brian Harry](https://blogs.msdn.microsoft.com/bharry) ([@bharry](https://twitter.com/bharry)) - Visual Studio ALM
+
 ### Elsewhere
 * [Phil Haack](http://haacked.com) ([@haacked](https://twitter.com/haacked)) - Former Microsoft employee, now works at GitHub.
 * [Eric Lippert](https://ericlippert.com) ([@ericlippert](https://twitter.com/ericlippert)) - Former Microsoft employee, now works at Facebook.

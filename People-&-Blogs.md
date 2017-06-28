@@ -3,7 +3,6 @@
 * [Scott Hanselman](http://www.hanselman.com/blog) ([@shanselman](https://twitter.com/shanselman)) - Web Platform
 * [Jon Galloway](https://weblogs.asp.net/jongalloway) ([@jongalloway](https://twitter.com/jongalloway)) - Web Platform
 * [David Fowler](http://davidfowl.com) ([@davidfowl](https://twitter.com/davidfowl)) - Web Platform
-* [Rob Conery]() ([@robconery](https://twitter.com/robconery)) - Role?
 * [Joe Duffy](http://joeduffyblog.com) ([xjoeduffyx](https://twitter.com/xjoeduffyx)) - Languages and Compiler
 * [Mark Zhou](https://blogs.msdn.microsoft.com/mazhou) ([]()) - Principal .NET developer
 * [Rowan Miller](http://romiller.com) ([@efmagicunicorns](https://twitter.com/efmagicunicorns)) - Entity Framework
@@ -14,6 +13,7 @@
 * [Jeff Atwood](https://blog.codinghorror.com) ([@codinghorror](https://twitter.com/codinghorror)) - Founder of StackOverflow
 * [Brian A. Randell](http://mcwtech.com/blogs/brianr) ([@brianrandell](https://twitter.com/brianrandell)) - MVP Visual Studio ALM
 * [Nikhil Kothari](http://www.nikhilk.net) ([]()) - Role?
+* [Rob Conery](http://rob.conery.io) ([@robconery](https://twitter.com/robconery)) - Role?
 * [Armen Shimoon](http://dotnetliberty.com) ([]()) - .Net Liberty
 ## Blogs
 * [.NET Web Development and Tools Blog](https://blogs.msdn.microsoft.com/webdev)

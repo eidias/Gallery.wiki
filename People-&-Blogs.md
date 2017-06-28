@@ -2,7 +2,7 @@
 ### Microsoft
 * [Scott Hanselman](http://www.hanselman.com/blog) ([@shanselman](https://twitter.com/shanselman)) - Web Platform
 * [Jon Galloway](https://weblogs.asp.net/jongalloway) ([@jongalloway](https://twitter.com/jongalloway)) - Web Platform
-* [David Fowler]() ([@davidfowl](https://twitter.com/davidfowl)) - Web Platform
+* [David Fowler](http://davidfowl.com) ([@davidfowl](https://twitter.com/davidfowl)) - Web Platform
 * [Rob Conery]() ([@robconery](https://twitter.com/robconery)) - Role?
 * [Joe Duffy](http://joeduffyblog.com) ([xjoeduffyx](https://twitter.com/xjoeduffyx)) - Languages and Compiler
 * [Mark Zhou](https://blogs.msdn.microsoft.com/mazhou) ([]()) - Principal .NET developer

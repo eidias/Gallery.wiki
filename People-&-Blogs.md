@@ -1,6 +1,6 @@
 ## People
 * [Scott Hanselman](http://www.hanselman.com/blog) ([@shanselman](https://twitter.com/shanselman)) - Works for the Web Platform team at Microsoft.
-* [Jon Galloway](https://weblogs.asp.net/jongalloway) ([@jongalloway](https://twitter.com/jongalloway)) - Technical Evangelist at Microsoft focused on ASP.NET and Windows Azure.
+* [Jon Galloway](https://weblogs.asp.net/jongalloway) ([@jongalloway](https://twitter.com/jongalloway)) - Technical Evangelist at Microsoft (ASP.NET and Azure).
 * [David Fowler]() ([@davidfowl](https://twitter.com/davidfowl)) - Role?
 * [Rob Conery]() ([@robconery](https://twitter.com/robconery)) - Role?
 * [Phil Haack](http://haacked.com) ([@haacked](https://twitter.com/haacked)) - Former Microsoft employee, now works at GitHub.

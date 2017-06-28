@@ -1,4 +1,4 @@
-## People
+## People you should know
 ### Microsoft
 * [Scott "Red Shirt" Guthrie](http://weblogs.asp.net/scottgu) ([@scottgu](https://twitter.com/scottgu)) - EVP Cloud and Enterprise
 * [Scott Hanselman](http://www.hanselman.com/blog) ([@shanselman](https://twitter.com/shanselman)) - Web Platform
@@ -9,7 +9,7 @@
 * [David Ebbo](http://blog.davidebbo.com) ([@davidebbo](https://twitter.com/davidebbo)) - Azure Web Sites
 * [Rowan Miller](http://romiller.com) ([@efmagicunicorns](https://twitter.com/efmagicunicorns)) - Entity Framework
 * [Arthur Vickers](https://blog.oneunicorn.com) ([@ajcvickers](https://twitter.com/ajcvickers)) - Entity Framework
-### Other
+### Elsewhere
 * [Phil Haack](http://haacked.com) ([@haacked](https://twitter.com/haacked)) - Former Microsoft employee, now works at GitHub.
 * [Eric Lippert](https://ericlippert.com) ([@ericlippert](https://twitter.com/ericlippert)) - Former Microsoft employee, now works at Facebook.
 * [Jeff Atwood](https://blog.codinghorror.com) ([@codinghorror](https://twitter.com/codinghorror)) - Founder of StackOverflow
@@ -17,7 +17,7 @@
 * [Nikhil Kothari](http://www.nikhilk.net) ([]()) - Role?
 * [Rob Conery](http://rob.conery.io) ([@robconery](https://twitter.com/robconery)) - Role?
 * [Armen Shimoon](http://dotnetliberty.com) ([]()) - .Net Liberty
-## Blogs
+## Blogs worth following
 * [.NET Web Development and Tools Blog](https://blogs.msdn.microsoft.com/webdev)
 * [.NET Blog](https://blogs.msdn.microsoft.com/dotnet)
 * [WPF Team Blog](https://blogs.msdn.microsoft.com/wpf)

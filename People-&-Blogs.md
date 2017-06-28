@@ -17,7 +17,7 @@
 * [Nikhil Kothari](http://www.nikhilk.net) ([]()) - Role?
 * [Rob Conery](http://rob.conery.io) ([@robconery](https://twitter.com/robconery)) - Role?
 * [Armen Shimoon](http://dotnetliberty.com) ([]()) - .Net Liberty
-## Blogs worth following
+## Blogs worth reading
 * [.NET Web Development and Tools Blog](https://blogs.msdn.microsoft.com/webdev)
 * [.NET Blog](https://blogs.msdn.microsoft.com/dotnet)
 * [WPF Team Blog](https://blogs.msdn.microsoft.com/wpf)

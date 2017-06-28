@@ -1,4 +1,4 @@
-## People you should know
+## People worth following
 ### Microsoft
 * [Scott "Red Shirt" Guthrie](http://weblogs.asp.net/scottgu) ([@scottgu](https://twitter.com/scottgu)) - EVP Cloud and Enterprise
 * [Scott Hanselman](http://www.hanselman.com/blog) ([@shanselman](https://twitter.com/shanselman)) - Web Platform

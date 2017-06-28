@@ -1,5 +1,5 @@
 ## People you should know
-### Microsoft
+### @Microsoft
 * [Scott "Red Shirt" Guthrie](http://weblogs.asp.net/scottgu) ([@scottgu](https://twitter.com/scottgu)) - EVP Cloud and Enterprise
 * [Scott Hanselman](http://www.hanselman.com/blog) ([@shanselman](https://twitter.com/shanselman)) - Web Platform
 * [Jon Galloway](https://weblogs.asp.net/jongalloway) ([@jongalloway](https://twitter.com/jongalloway)) - Web Platform

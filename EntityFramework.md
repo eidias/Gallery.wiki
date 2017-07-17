@@ -1,6 +1,6 @@
-** Noteworthy
+## Noteworthy
 EDMX will not be supported in future versions of EF  
 EF Core is not EF 6  
 
-** Related projects
+## Related projects
 * [LINQKit](https://github.com/scottksmith95/LINQKit)

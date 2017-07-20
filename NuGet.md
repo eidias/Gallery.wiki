@@ -26,7 +26,7 @@
         )
         Process
         {
-    		Write-Host "We are adding something."
+    	Write-Host "We are adding something."
         }
     }
 
@@ -39,7 +39,7 @@
         )
         Process
         {
-    		Write-Host "We are removing something."
+    	Write-Host "We are removing something."
         }
     }
 

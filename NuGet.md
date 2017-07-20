@@ -1,4 +1,4 @@
-## Create the nuspec
+## Create the nuspec file
     <?xml version="1.0"?>
     <package>
         <metadata>

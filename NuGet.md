@@ -53,6 +53,6 @@
 	}
 
 	Import-Module (Join-Path $toolsPath module.psm1)
-## Create package
+## Create package in PowerShell
 	Start-BitsTransfer https://dist.nuget.org/win-x86-commandline/latest/nuget.exe
 	Start-Process .\nuget.exe -ArgumentList "pack package.nuspec" -Wait

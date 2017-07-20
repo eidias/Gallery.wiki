@@ -13,7 +13,7 @@
             <file src="myotherlib.dll" target="tools"/>
             <file src="..\lib\bin\*.*" target="tools"/>
             <file src="init.ps1" target="tools"/>
-            <file src="demo.psm1" target="tools"/>
+            <file src="module.psm1" target="tools"/>
         </files>
     </package>
 ## Create the module.psm file

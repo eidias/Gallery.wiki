@@ -1,4 +1,4 @@
-## Create the nuspec file
+## Create the package.nuspec file
     <?xml version="1.0"?>
     <package>
         <metadata>
@@ -53,3 +53,6 @@
 	}
 
 	Import-Module (Join-Path $toolsPath module.psm1)
+## Create package
+	Start-BitsTransfer https://dist.nuget.org/win-x86-commandline/latest/nuget.exe
+	Start-Process .\nuget.exe -ArgumentList "pack package.nuspec" -Wait

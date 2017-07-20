@@ -6,7 +6,7 @@
             <title>demo</title>
             <version>0.0.0.0</version>
             <authors>Someone</authors>
-            <description>A really nice project to demonstrate standalone NuGet generation.</description>
+            <description>Demonstrates standalone NuGet generation.</description>
         </metadata>
         <files>
             <file src="mylib.dll" target="lib\net40"/>

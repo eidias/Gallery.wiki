@@ -47,9 +47,9 @@
 ## Create the init.ps1 file
 	param($installPath, $toolsPath, $package, $project)
 
-	if (Get-Module | ?{ $_.Name -eq 'demo' })
+	if (Get-Module | ?{ $_.Name -eq 'module' })
 	{
-	    Remove-Module demo
+	    Remove-Module module
 	}
 
-	Import-Module (Join-Path $toolsPath demo.psm1)
+	Import-Module (Join-Path $toolsPath module.psm1)

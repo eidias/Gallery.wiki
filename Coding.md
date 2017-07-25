@@ -3,7 +3,7 @@ First released 2000 by Anders Hejlsberg (Object oriented, Strongly typed, Declar
 Original named COOL (C-Like Object-Oriented-Language)
 * [C# Operators](https://msdn.microsoft.com/en-us/library/6a71f45d.aspx)
 
-## Design
+## Object Oriented Design (OOD)
 * [Agile development discourages Big Design Up Front, is this a conflict with software architecture?](http://bhumitpatel.me/agile-discourages-bduf-conflict)
 * [Clean Code Developer](http://clean-code-developer.de)
 * [Object Oriented Design](http://www.oodesign.com)

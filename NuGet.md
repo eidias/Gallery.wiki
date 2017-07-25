@@ -65,7 +65,7 @@ The starting point is to search by tag or term on [Nuget](https://nuget.org). Th
 
     Export-ModuleMember @('Add-Something', 'Remove-Something')
 ### Create the init.ps1 file
-This files is part of the package and is automatically run by NuGet the first time a package is installed. It is typically used to add additional commands to the [Package Manager Console](https://docs.microsoft.com/en-us/nuget/tools/package-manager-console) in Visual Studio.
+This file becomes part of the package and is automatically run by NuGet the first time a package is installed. It is typically used to add additional commands to the [Package Manager Console](https://docs.microsoft.com/en-us/nuget/tools/package-manager-console) in Visual Studio.
 
 	param($installPath, $toolsPath, $package, $project)
 
@@ -75,8 +75,8 @@ This files is part of the package and is automatically run by NuGet the first ti
 	}
 
 	Import-Module (Join-Path $toolsPath module.psm1)
-### Create package in PowerShell
-The only required component is nuget.exe which can be directly downloaded from [nuget.org](https://dist.nuget.org/win-x86-commandline/latest/nuget.exe). The download process can directly be integrated in the PowerShell file.
+### Create the package using PowerShell
+To create the package nuget.exe is required, which can be directly downloaded from [nuget.org](https://dist.nuget.org/win-x86-commandline/latest/nuget.exe). The download process can be integrated in the PowerShell file.
 
 	Start-BitsTransfer https://dist.nuget.org/win-x86-commandline/latest/nuget.exe
 	Start-Process .\nuget.exe -ArgumentList "pack package.nuspec" -Wait

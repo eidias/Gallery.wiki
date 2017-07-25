@@ -1,3 +1,8 @@
+## C#
+First released 2000 by Anders Hejlsberg (Object oriented, Strongly typed, Declarative, Imperative, Functional, Generic)
+Original named COOL (C-Like Object-Oriented-Language)
+* [C# Operators](https://msdn.microsoft.com/en-us/library/6a71f45d.aspx)
+
 ## Design
 * [Agile development discourages Big Design Up Front, is this a conflict with software architecture?](http://bhumitpatel.me/agile-discourages-bduf-conflict)
 * [Clean Code Developer](http://clean-code-developer.de)
@@ -5,7 +10,8 @@
 ## Licensing
 * [Choose an open source license](http://choosealicense.com)
 * [Semantic Versioning 2.0.0](http://semver.org)
-## Why you should...
+## Clean code
+### Why you should...
 ...not use #regions  
 http://blog.codinghorror.com/the-problem-with-code-folding  
 ...not use the repository pattern together with EF  

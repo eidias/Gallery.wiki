@@ -1,3 +1,21 @@
+# Which packages should I use?
+The starting point is to search by tag or term on [Nuget](https://nuget.org). The results should be qualified as followed:
+1. Check versions and download count -> more downloads of recent versions is better
+2. Number of active developers -> more is better
+3. Check dependencies -> fewer is better, Dependance on already installed packages is better
+# Well-known packages by topic
+## IoC container
+1. [Autofac](http://www.nuget.org/packages/Autofac)  
+2. [StructureMap](http://www.nuget.org/packages/structuremap)  
+3. [Castle](http://www.nuget.org/packages/Castle.Core)  
+4. [Unity](http://www.nuget.org/packages/Unity)  
+5. [Ninject](http://www.nuget.org/packages/Ninject)  
+## Mocking Frameworks
+1. [Moq](http://www.nuget.org/packages/Moq)  
+2. [NSubstitute](http://www.nuget.org/packages/NSubstitute)  
+3. [RhinoMocks](http://www.nuget.org/packages/RhinoMocks)  
+4. [FakeItEasy](http://www.nuget.org/packages/FakeItEasy)  
+5. [JustMock](http://www.nuget.org/packages/JustMock)
 # Create a standalone NuGet package
 ## Create the package.nuspec file
     <?xml version="1.0"?>

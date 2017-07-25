@@ -2,6 +2,7 @@
 First released 2000 by Anders Hejlsberg (Object oriented, Strongly typed, Declarative, Imperative, Functional, Generic)
 Original named COOL (C-Like Object-Oriented-Language)
 * [C# Operators](https://msdn.microsoft.com/en-us/library/6a71f45d.aspx)
+* [List of C# features by version](http://dotnetcrunch.com/list-of-c-new-features-by-version)
 
 ## Object Oriented Design (OOD)
 * [Agile development discourages Big Design Up Front, is this a conflict with software architecture?](http://bhumitpatel.me/agile-discourages-bduf-conflict)

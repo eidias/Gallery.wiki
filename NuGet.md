@@ -1,23 +1,23 @@
-# Which packages should I use?
+## Which packages should I use?
 The starting point is to search by tag or term on [Nuget](https://nuget.org). The results should be qualified as followed:
 1. Check versions and download count -> more downloads of recent versions is better
 2. Number of active developers -> more is better
 3. Check dependencies -> fewer is better, Dependance on already installed packages is better
 # Well-known packages by topic
-## IoC container
+### IoC container
 1. [Autofac](http://www.nuget.org/packages/Autofac)  
 2. [StructureMap](http://www.nuget.org/packages/structuremap)  
 3. [Castle](http://www.nuget.org/packages/Castle.Core)  
 4. [Unity](http://www.nuget.org/packages/Unity)  
 5. [Ninject](http://www.nuget.org/packages/Ninject)  
-## Mocking Frameworks
+### Mocking Frameworks
 1. [Moq](http://www.nuget.org/packages/Moq)  
 2. [NSubstitute](http://www.nuget.org/packages/NSubstitute)  
 3. [RhinoMocks](http://www.nuget.org/packages/RhinoMocks)  
 4. [FakeItEasy](http://www.nuget.org/packages/FakeItEasy)  
 5. [JustMock](http://www.nuget.org/packages/JustMock)
-# Create a standalone NuGet package
-## Create the package.nuspec file
+## Create a standalone NuGet package
+### Create the package.nuspec file
     <?xml version="1.0"?>
     <package>
         <metadata>
@@ -35,7 +35,7 @@ The starting point is to search by tag or term on [Nuget](https://nuget.org). Th
             <file src="module.psm1" target="tools"/>
         </files>
     </package>
-## Create the module.psm file
+### Create the module.psm file
     function Add-Something
     {
         [CmdletBinding()]
@@ -63,7 +63,7 @@ The starting point is to search by tag or term on [Nuget](https://nuget.org). Th
     }
 
     Export-ModuleMember @('Add-Something', 'Remove-Something')
-## Create the init.ps1 file
+### Create the init.ps1 file
 	param($installPath, $toolsPath, $package, $project)
 
 	if (Get-Module | ?{ $_.Name -eq 'module' })
@@ -72,6 +72,6 @@ The starting point is to search by tag or term on [Nuget](https://nuget.org). Th
 	}
 
 	Import-Module (Join-Path $toolsPath module.psm1)
-## Create package in PowerShell
+### Create package in PowerShell
 	Start-BitsTransfer https://dist.nuget.org/win-x86-commandline/latest/nuget.exe
 	Start-Process .\nuget.exe -ArgumentList "pack package.nuspec" -Wait

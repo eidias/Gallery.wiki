@@ -18,6 +18,7 @@ The starting point is to search by tag or term on [Nuget](https://nuget.org). Th
 5. [JustMock](http://www.nuget.org/packages/JustMock)
 ## Create a standalone NuGet package
 ### Create the package.nuspec file
+The only required component is NuGet.exe which can be directly downloaded from [nuget.org](https://dist.nuget.org/win-x86-commandline/latest/nuget.exe).
     <?xml version="1.0"?>
     <package>
         <metadata>

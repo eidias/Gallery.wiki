@@ -8,13 +8,3 @@ Amend previous commit
 Repo names, repo layouts
 Fowler, dotnetlayout.md https://gist.github.com/davidfowl/ed7564297c61fe9ab814
 md = markdown
-## Security
-### Authentication
-* User in HttpContext
-* WindowsIdentity of application
-* Authentication Module?
-* Windows Authentication, AuthPersist (prevent repeated auth requests)
-* BUILTIN only for local Windows groups like "Users" or "Administrators"
-### Topics
-* GeoBlocking
-* Captchas

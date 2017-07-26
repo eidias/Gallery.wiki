@@ -1,3 +1,5 @@
+## Reference
+* [Standard Numeric Format Strings](https://docs.microsoft.com/en-us/dotnet/standard/base-types/standard-numeric-format-strings)
 ## C#
 First released 2000 by Anders Hejlsberg (Object oriented, Strongly typed, Declarative, Imperative, Functional, Generic)
 Original named COOL (C-Like Object-Oriented-Language)

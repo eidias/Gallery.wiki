@@ -9,3 +9,6 @@ Good readup can be found [here](https://github.com/AppVeyor/AppRolla/wiki/Config
     $totalMemory = $operatingSystem.TotalVisibleMemorySize
     $memoryUsed = ($freeMemory/ $totalMemory) * 100
     $percentMemoryUsed = "{0:N2}" -f $memoryUsed
+
+## WMI
+Listening to [WMI events](https://foxdeploy.com/2016/12/16/registering-for-wmi-events-in-powershell).

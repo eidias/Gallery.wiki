@@ -27,3 +27,8 @@ For more shortcuts visit Mads Kristensens [complete list](http://visualstudiosho
 * Project References
 * Shared Projects in VS2015  
 * EditorConfig (VS2017)
+
+## Automation
+    $dte = [System.Runtime.InteropServices.Marshal]::GetActiveObject("VisualStudio.DTE.11.0")
+    $dte.solution.Create("D:\Testing", "Acme.sln")
+    $dte.solution.SaveAs("D:\Testing\Acme.sln")

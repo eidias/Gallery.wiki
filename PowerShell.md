@@ -12,3 +12,13 @@ Good readup can be found [here](https://github.com/AppVeyor/AppRolla/wiki/Config
 
 ## WMI
 Listening to [WMI events](https://foxdeploy.com/2016/12/16/registering-for-wmi-events-in-powershell).
+
+    $action = {
+        Write-Host $Event.SourceEventArgs.NewEvent.TargetInstance.PartComponent
+    }
+    $query = 'SELECT * FROM __InstanceCreationEvent WITHIN 10 
+        WHERE TargetInstance ISA "CIM_DirectoryContainsFile"
+        AND TargetInstance.GroupComponent = "Win32_Directory.Name=\"c:\\\\Temp\""'
+    Register-WmiEvent -Query $query -SourceIdentifier "WatchFolder" -Action $action
+    Unregister-Event -SourceIdentifier "WatchFolder"
+

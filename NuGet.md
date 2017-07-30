@@ -65,7 +65,7 @@ The starting point is to search by tag or term on [Nuget](https://nuget.org). Th
 
     Export-ModuleMember @('Add-Something', 'Remove-Something')
 ### Create the init.ps1 file
-This file becomes part of the package and is automatically run by NuGet the first time a package is installed. It is typically used to add additional commands to the [Package Manager Console](https://docs.microsoft.com/en-us/nuget/tools/package-manager-console) in Visual Studio.
+This file becomes part of the package and is automatically run by NuGet the first time a package is installed. It is typically used to add additional commands to the [Package Manager Console](https://docs.microsoft.com/en-us/nuget/tools/package-manager-console) in Visual Studio. The script can manipulate solutions using [Visual Studio DTE](https://msdn.microsoft.com/en-us/library/envdte.aspx).
 
 	param($installPath, $toolsPath, $package, $project)
 

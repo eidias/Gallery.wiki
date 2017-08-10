@@ -1,3 +1,6 @@
+## Useful tools
+* [PowerShell Module Browser](https://docs.microsoft.com/de-ch/powershell/module)
+
 ## Remoting
 Good readup can be found [here](https://github.com/AppVeyor/AppRolla/wiki/Configuring-Windows-PowerShell-remoting)
 

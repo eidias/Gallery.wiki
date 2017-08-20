@@ -16,6 +16,8 @@ The starting point is to search by tag or term on [Nuget](https://nuget.org). Th
 3. [RhinoMocks](http://www.nuget.org/packages/RhinoMocks)  
 4. [FakeItEasy](http://www.nuget.org/packages/FakeItEasy)  
 5. [JustMock](http://www.nuget.org/packages/JustMock)
+### Web API
+1. [refit]()
 ## Create a standalone NuGet package
 ### Create the package.nuspec file
 

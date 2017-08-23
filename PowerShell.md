@@ -2,7 +2,7 @@
 * [PowerShell Module Browser](https://docs.microsoft.com/de-ch/powershell/module)
 
 ## Remoting
-Good readup can be found [here](https://github.com/AppVeyor/AppRolla/wiki/Configuring-Windows-PowerShell-remoting)
+Good readup can be found [here](https://github.com/AppVeyor/AppRolla/wiki/Configuring-Windows-PowerShell-remoting). In many situations you will have to skip the CA check upon connection as most Remotes PS ports don't use official certificates.
 
     Get-Counter '\Memory\Available MBytes'
     Get-Counter '\Processor(_Total)\% Processor Time'

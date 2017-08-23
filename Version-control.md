@@ -6,7 +6,7 @@ Repo names, repo layouts
 Fowler, dotnetlayout.md https://gist.github.com/davidfowl/ed7564297c61fe9ab814
 md = markdown
 ## MSBuild
-Parameters in BuidlDefinition for WebApplication Transformation  
+Parameters in build definition for web application transformation  
 
     /p:UseWPP_CopyWebApplication=True
     /p:PipelineDependsOnBuild=False

@@ -5,8 +5,7 @@ Stop the running instance
 Add Paramerter -m; in front of the other parameters under advanced  
 Open command prompt in the SQL Server directory  
 Restart the SQL Express Instance  
-1. Execute the following commands  
-
+Execute the following commands  
 
     cd "\Program Files\Microsoft SQL Server\MSSQL10.SQLEXPRESS\MSSQL\Binn"
     sqlcmd -S .\SQLEXPRESS -E

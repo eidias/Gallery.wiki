@@ -5,3 +5,8 @@ Amend previous commit
 Repo names, repo layouts
 Fowler, dotnetlayout.md https://gist.github.com/davidfowl/ed7564297c61fe9ab814
 md = markdown
+## MSBuild
+Parameters in BuidlDefinition for WebApplication Transformation  
+
+    /p:UseWPP_CopyWebApplication=True
+    /p:PipelineDependsOnBuild=False

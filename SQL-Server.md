@@ -22,8 +22,6 @@ Use the "Application Name" in Connection Strings for Activity Monitor or Dynamic
 * MSSQLLOCALDB -> (localdb)\MSSQLLocalDB
 ## Commands
 Mark a table as system object  
-
     EXEC sp_ms_marksystemobject 'TableName' Go
-
 
 

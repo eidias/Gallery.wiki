@@ -1,1 +1,7 @@
 ## GitHub
+GitHub short intro -> Repo / Gist, Staging, Push, Pull, Sync, Fork, Clone
+Staging = Changes that will be committed
+Amend previous commit
+Repo names, repo layouts
+Fowler, dotnetlayout.md https://gist.github.com/davidfowl/ed7564297c61fe9ab814
+md = markdown

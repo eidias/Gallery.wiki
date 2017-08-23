@@ -13,13 +13,6 @@ Simple answer: Either you can use Windows Authentication or you should forget it
     msdeploy -verb:sync -source:contentPath="C:\Test1" -dest:contentPath="C:\Test2" -preSync:runcommand="c:\MyBatchFile.bat"
     msdeploy -whatif -verb:sync -source:contentPath=c:\inetpub\Site1 -dest:contentPath=C:\Inetpub\Site2
     msdeploy.exe -verb:sync -source:iisApp=mySite -dest:auto,computername=<publishUrl> -enableRule:AppOffline
-## Git/GitHub
-GitHub short intro -> Repo / Gist, Staging, Push, Pull, Sync, Fork, Clone
-Staging = Changes that will be committed
-Amend previous commit
-Repo names, repo layouts
-Fowler, dotnetlayout.md https://gist.github.com/davidfowl/ed7564297c61fe9ab814
-md = markdown
 ## Background Intelligent Transfer Service (BITS)
 Start by reading the overview [here](http://technet.microsoft.com/en-us/library/dn282296.aspx).
 ### Components

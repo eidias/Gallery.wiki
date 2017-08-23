@@ -18,5 +18,6 @@ Stop the instance
 Remove the -m; parameter  
 Restart the instance  
 ## Connection strings
+Use the "Application Name" in Connection Strings for Activity Monitor or Dynamic Management Views
 * MSSQLLOCALDB -> (localdb)\MSSQLLocalDB
 

@@ -22,6 +22,14 @@ Use the "Application Name" in Connection Strings for Activity Monitor or Dynamic
 * MSSQLLOCALDB -> (localdb)\MSSQLLocalDB
 ## Commands
 Mark a table as system object  
-    EXEC sp_ms_marksystemobject 'TableName' Go
 
+    EXEC sp_ms_marksystemobject 'TableName' Go
+Last inserted index plus one  
+
+    UPDATE Counter
+    SET LastValue = LastValue + 1
+    OUTPUT INSERTED.LastValue INTO @variable
+    WHERE Type = 'Customer';
+
+Export this into a scalar valued function
 

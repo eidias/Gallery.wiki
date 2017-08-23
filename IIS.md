@@ -6,6 +6,10 @@ Using IIS as webserver and SQL Server as database is really a common scenario. T
 Simple answer: Either you can use Windows Authentication or you should forget it. Operating SQL Server in mixed mode gets you directly in password hell. You must have an "sa" account and manage its password and you need a SQL Server account for every single connection. No need to mention that you have to manage this password also and tehn you need to go and encrypt connection strings...
 * [Introduction to Kerberos Authentication](http://blogs.msdn.com/b/chiranth/archive/2014/04/17/setting-up-kerberos-authentication-for-a-website-in-iis.aspx)
 * [Setting up Kerberos Authentication for a Website in IIS](https://blogs.msdn.microsoft.com/chiranth/2013/09/20/all-about-kerberos-the-three-headed-dog-with-respect-to-iis-and-sql)
+## URL Rewriting
+    RewriteCond %{HTTP_HOST} ^www\.example\.com
+    RewriteCond %{REQUEST_URI} !^/example
+    Rewriterule ^(.*)$ /example/$1
 ## WebDeploy
 ### Sample commands
     msdeploy -verb:sync -source:dirpath=c:\Site1 -dest:dirpath=c:\Site2,ignoreErrors=0x80070005

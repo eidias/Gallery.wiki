@@ -1,11 +1,11 @@
 ## Tasks
-### Add new user to admin group 
-Open SQL Server Configuration Manager  
-Stop the running instance  
-Add Paramerter -m; in front of the other parameters under advanced  
-Open command prompt in the SQL Server directory  
-Restart the SQL Express Instance  
-Execute the following commands  
+### Add new user to admin group
+1. Open SQL Server Configuration Manager
+2. Stop the running instance
+3. Add Paramerter -m; in front of the other parameters under advanced
+4. Open command prompt in the SQL Server directory
+5. Restart the SQL Express Instance
+6. Execute the following commands
 
     cd "\Program Files\Microsoft SQL Server\MSSQL10.SQLEXPRESS\MSSQL\Binn"
     sqlcmd -S .\SQLEXPRESS -E

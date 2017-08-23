@@ -1,6 +1,11 @@
 ## IIS
 * [URL Rewrite Module Configuration Reference](http://www.iis.net/learn/extensions/url-rewrite-module/url-rewrite-module-configuration-reference)
 * [Description of default permissions and user rights for IIS 7.0, IIS 7.5, and IIS 8.0] (https://support.microsoft.com/en-us/kb/981949)
+### Windows Authentication for IIS and SQL Server
+Using IIS as webserver and SQL Server as database is really a common scenario. The question is how do you authenticate IIS against the database? 
+Simple answer: Either you can use Windows Authentication or you should forget it. Operating SQL Server in mixed mode gets you directly in password hell. You must have an "sa" account and manage its password and you need a SQL Server account for every single connection. No need to mention that you have to manage this password also and tehn you need to go and encrypt connection strings...
+* [Introduction to Kerberos Authentication](http://blogs.msdn.com/b/chiranth/archive/2014/04/17/setting-up-kerberos-authentication-for-a-website-in-iis.aspx)
+* [Setting up Kerberos Authentication for a Website in IIS](https://blogs.msdn.microsoft.com/chiranth/2013/09/20/all-about-kerberos-the-three-headed-dog-with-respect-to-iis-and-sql)
 ## Git/GitHub
 GitHub short intro -> Repo / Gist, Staging, Push, Pull, Sync, Fork, Clone
 Staging = Changes that will be committed

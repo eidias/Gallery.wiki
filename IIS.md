@@ -13,6 +13,9 @@ Simple answer: Either you can use Windows Authentication or you should forget it
     msdeploy -verb:sync -source:contentPath="C:\Test1" -dest:contentPath="C:\Test2" -preSync:runcommand="c:\MyBatchFile.bat"
     msdeploy -whatif -verb:sync -source:contentPath=c:\inetpub\Site1 -dest:contentPath=C:\Inetpub\Site2
     msdeploy.exe -verb:sync -source:iisApp=mySite -dest:auto,computername=<publishUrl> -enableRule:AppOffline
+    msdeploy -verb:sync -source:apphostconfig="Default Web Site" -dest:apphostconfig="Default Web Site",computername=Server1 -dest:apphostconfig="Default Web Site" -whatif > msdeploysync.log
+    msdeploy -verb=sync -source=metakey=/lm/w3svc/1 -dest=metakey=/lm/w3svc/2 -verbose
+
 ## Background Intelligent Transfer Service (BITS)
 Start by reading the overview [here](http://technet.microsoft.com/en-us/library/dn282296.aspx).
 ### Components

@@ -8,3 +8,17 @@ Amend previous commit
 Repo names, repo layouts
 Fowler, dotnetlayout.md https://gist.github.com/davidfowl/ed7564297c61fe9ab814
 md = markdown
+## Background Intelligent Transfer Service (BITS)
+Start by reading the overview [here](http://technet.microsoft.com/en-us/library/dn282296.aspx).
+### Components
+* Bits IIS Extensions
+* Bits Notifications
+* Bits Compact Server for Domain internal stuff only
+### Advantage of BITS over FTP
+* Uses HTTPS
+* Easier to implement behind firewalls (PASV)
+* Uses a separate VERB -> Fine grained authorizations
+* Notifications
+* Resilient Down/Uploads
+* Implemented in the OS and used e.g. for Windows Updates
+

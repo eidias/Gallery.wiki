@@ -5,5 +5,5 @@ Before you go and install all kind of 3rd party libraries to speed-up your devel
 ## PDF manipulation
 * [soft Xpansion GmbH & Co. KG ](http://soft-xpansion.eu)
 ## Benchmarking
-[BenchmarkDotNet](http://benchmarkdotnet.org)
+* [BenchmarkDotNet](http://benchmarkdotnet.org)
 

@@ -15,6 +15,8 @@ Original named COOL (C-Like Object-Oriented-Language)
 * [Choose an open source license](http://choosealicense.com)
 * [Semantic Versioning 2.0.0](http://semver.org)
 ## Clean code
+## Articles
+* [Learn how to make a good code by bad example](https://www.codeproject.com/Articles/1083348/Csharp-BAD-PRACTICES-Learn-how-to-make-a-good-code)
 ### Why you should...
 ...not use #regions  
 http://blog.codinghorror.com/the-problem-with-code-folding  

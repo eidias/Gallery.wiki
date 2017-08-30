@@ -19,3 +19,4 @@ Parameters in build definition for web application transformation
 * Jenkins
 ## Points of interest
 * [Cake (C# Make)](https://cakebuild.net)
+* [ILMerge](https://github.com/Microsoft/ILMerge)

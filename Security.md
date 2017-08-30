@@ -10,3 +10,6 @@
 ## Other topics
 * GeoBlocking
 * Captchas
+* Cert store of the build agent? Assembly manifest signing
+* Strong naming
+

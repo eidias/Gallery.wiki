@@ -10,6 +10,7 @@ Original named COOL (C-Like Object-Oriented-Language)
 * [Agile development discourages Big Design Up Front, is this a conflict with software architecture?](http://bhumitpatel.me/agile-discourages-bduf-conflict)
 * [Clean Code Developer](http://clean-code-developer.de)
 * [Object Oriented Design](http://www.oodesign.com)
+* [Convention over Configuration](https://facilethings.com/blog/en/convention-over-configuration)
 ## Licensing
 * [Choose an open source license](http://choosealicense.com)
 * [Semantic Versioning 2.0.0](http://semver.org)

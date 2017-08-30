@@ -17,4 +17,5 @@ Parameters in build definition for web application transformation
 * GitLab CI
 * TeamCity
 * Jenkins
-
+## Points of interest
+* [Cake](https://cakebuild.net)

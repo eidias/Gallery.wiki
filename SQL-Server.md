@@ -1,3 +1,5 @@
+## Articles
+* [JSON in SQL Server 2016](https://blogs.technet.microsoft.com/dataplatforminsider/2016/01/05/json-in-sql-server-2016-part-1-of-4/)
 ## Tasks
 ### Add new user to admin group
 Open SQL Server Configuration Manager  

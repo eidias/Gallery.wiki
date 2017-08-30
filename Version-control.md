@@ -10,3 +10,11 @@ Parameters in build definition for web application transformation
 
     /p:UseWPP_CopyWebApplication=True
     /p:PipelineDependsOnBuild=False
+
+## Continous integration
+* AppVeyor
+* Visual Studio Team Services
+* GitLab CI
+* TeamCity
+* Jenkins
+

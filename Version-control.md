@@ -2,11 +2,12 @@
 * Gives every developer their own local copy of the entire project
 * You can add commits to your local repository and completely forget about upstream developments until it's convenient.
 * Git branches are designed to be a fail-safe mechanism for integrating code and sharing changes between repositories
-### Workflows
+### Gitflow
 * [Comparing Workflows](https://www.atlassian.com/git/tutorials/comparing-workflows#!workflow-gitflow)
-Typical Gitflow  
-Before the developer can publish their feature, they need to fetch the updated central commits and rebase their changes on top of them.
-When you clone a repository, Git automatically adds a shortcut called origin that points back to the “parent” repository, under the assumption that you'll want to interact with it further on down the road.
+
+1) Before the developer can publish their feature, they need to fetch the updated central commits and rebase their changes on top of them.
+2) When you clone a repository, Git automatically adds a shortcut called origin that points back to the “parent” repository, under the assumption that you'll want to interact with it further on down the road.
+3) All local repositories are private.
 ### GitHub
 GitHub short intro -> Repo / Gist, Staging, Push, Pull, Sync, Fork, Clone
 Staging = Changes that will be committed

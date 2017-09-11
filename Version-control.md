@@ -1,3 +1,5 @@
+## Git
+* [Comparing Workflows](https://www.atlassian.com/git/tutorials/comparing-workflows#!workflow-gitflow)
 ## GitHub
 GitHub short intro -> Repo / Gist, Staging, Push, Pull, Sync, Fork, Clone
 Staging = Changes that will be committed

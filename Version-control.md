@@ -1,6 +1,9 @@
 ## Git
+* Gives every developer their own local copy of the entire project
+* You can add commits to your local repository and completely forget about upstream developments until it's convenient.
+### Workflows
 * [Comparing Workflows](https://www.atlassian.com/git/tutorials/comparing-workflows#!workflow-gitflow)
-## GitHub
+### GitHub
 GitHub short intro -> Repo / Gist, Staging, Push, Pull, Sync, Fork, Clone
 Staging = Changes that will be committed
 Amend previous commit

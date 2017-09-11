@@ -8,6 +8,8 @@
 1) Before the developer can publish their feature, they need to fetch the updated central commits and rebase their changes on top of them.
 2) When you clone a repository, Git automatically adds a shortcut called origin that points back to the “parent” repository, under the assumption that you'll want to interact with it further on down the road.
 3) All local repositories are private.
+4) The great thing about Git is that anyone can resolve their own merge conflicts.
+
 ### GitHub
 GitHub short intro -> Repo / Gist, Staging, Push, Pull, Sync, Fork, Clone
 Staging = Changes that will be committed

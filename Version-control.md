@@ -1,6 +1,7 @@
 ## Git
 * Gives every developer their own local copy of the entire project
 * You can add commits to your local repository and completely forget about upstream developments until it's convenient.
+* Git branches are designed to be a fail-safe mechanism for integrating code and sharing changes between repositories
 ### Workflows
 * [Comparing Workflows](https://www.atlassian.com/git/tutorials/comparing-workflows#!workflow-gitflow)
 ### GitHub

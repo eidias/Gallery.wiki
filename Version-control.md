@@ -4,6 +4,9 @@
 * Git branches are designed to be a fail-safe mechanism for integrating code and sharing changes between repositories
 ### Workflows
 * [Comparing Workflows](https://www.atlassian.com/git/tutorials/comparing-workflows#!workflow-gitflow)
+Typical Gitflow  
+Before the developer can publish their feature, they need to fetch the updated central commits and rebase their changes on top of them.
+When you clone a repository, Git automatically adds a shortcut called origin that points back to the “parent” repository, under the assumption that you'll want to interact with it further on down the road.
 ### GitHub
 GitHub short intro -> Repo / Gist, Staging, Push, Pull, Sync, Fork, Clone
 Staging = Changes that will be committed

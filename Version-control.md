@@ -29,6 +29,9 @@ Parameters in build definition for web application transformation
     /p:UseWPP_CopyWebApplication=True
     /p:PipelineDependsOnBuild=False
 
+## Visual Studio Team Services (VSTS)
+* Branch policies -> Gated checkins
+
 ## Continous integration
 * AppVeyor
 * Visual Studio Team Services

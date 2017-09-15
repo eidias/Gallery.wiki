@@ -10,6 +10,7 @@
 * [Rowan Miller](http://romiller.com) ([@efmagicunicorns](https://twitter.com/efmagicunicorns)) - Entity Framework
 * [Arthur Vickers](https://blog.oneunicorn.com) ([@ajcvickers](https://twitter.com/ajcvickers)) - Entity Framework
 * [Brian Harry](https://blogs.msdn.microsoft.com/bharry) ([@bharry](https://twitter.com/bharry)) - Visual Studio ALM
+* [Immo Landwerth](http://immo.landwerth.net) ([(@terrajobst](https://twitter.com/terrajobst)) - .NET Framework
 
 ### Elsewhere
 * [Phil Haack](http://haacked.com) ([@haacked](https://twitter.com/haacked)) - Former Microsoft employee, now works at GitHub.

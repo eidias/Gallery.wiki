@@ -1,7 +1,7 @@
 ## Speed-Ups
 * Add references via dialog search box
 
-## Options
+## Customize options
 * Disable adding * for new lines in multi-line comments
 
 ## Shortcuts

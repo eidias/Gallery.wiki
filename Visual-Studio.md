@@ -3,6 +3,7 @@
 
 ## Customize options
 * Disable adding * for new lines in multi-line comments
+* Disable CodeLens
 
 ## Shortcuts
 * Ctrl+Shift+F12 -> Move to next error

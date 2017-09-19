@@ -1,5 +1,8 @@
-## Speed-ups
+## Speed-Ups
 * Add references via dialog search box
+
+## Options
+* Disable adding * for new lines in multi-line comments
 
 ## Shortcuts
 * Ctrl+Shift+F12 -> Move to next error

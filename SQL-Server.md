@@ -1,5 +1,6 @@
 ## Articles
 * [JSON in SQL Server 2016](https://blogs.technet.microsoft.com/dataplatforminsider/2016/01/05/json-in-sql-server-2016-part-1-of-4/)
+* [Query Notifications in SQL Server](https://docs.microsoft.com/en-us/dotnet/framework/data/adonet/sql/query-notifications-in-sql-server)
 ## Tasks
 ### Add new user to admin group
 Open SQL Server Configuration Manager  

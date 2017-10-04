@@ -5,6 +5,7 @@
 
 ## Assertion Frameworks
 * https://github.com/shouldly/shouldly
+* [Mocking EF](https://www.jankowskimichal.pl/en/2016/01/mocking-dbcontext-and-dbset-with-moq/)
 
 ## Mocking Frameworks
 Moq,

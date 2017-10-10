@@ -12,4 +12,5 @@
 * Captchas
 * Cert store of the build agent? Assembly manifest signing
 * Strong naming (Justification?)
+* [Bcrypt](https://github.com/BcryptNet/bcrypt.net)
 

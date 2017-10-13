@@ -26,6 +26,7 @@ For more shortcuts visit Mads Kristensens [complete list](http://visualstudiosho
 * [MSBuild Task Reference](https://msdn.microsoft.com/en-us/library/7z253716.aspx)
 * [Custom Tool (Single File Generator) for Visual Studio 2015](https://www.codeproject.com/tips/1023337/custom-tool-single-file-generator-for-visual-studi)
 * [Using Regular Expressions in Visual Studio](https://msdn.microsoft.com/en-us/library/2k3te2cs.aspx)
+* [Developer Community](https://developercommunity.visualstudio.com)
 
 ## Notes
 * Project References

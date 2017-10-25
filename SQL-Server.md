@@ -24,6 +24,9 @@ Restart the instance
 Use the "Application Name" in Connection Strings for Activity Monitor or Dynamic Management Views  
 
     MSSQLLOCALDB -> (localdb)\MSSQLLocalDB
+    EXPRESS -> (local)\SQLEXPRESS
+    STANDARD -> (local)\MSSQLSERVER
+
 ## Commands
 Mark a table as system object  
 
